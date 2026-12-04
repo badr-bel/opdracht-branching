@@ -1,6 +1,6 @@
 # Menu
 
 - soep: pompoenensoep
-- hoofdgerecht: stoofvlees
+- hoofdgerecht: couscous
 - prijs: 14 euro
 - dessert: tiramisu
